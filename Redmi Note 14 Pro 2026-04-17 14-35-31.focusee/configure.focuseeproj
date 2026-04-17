@@ -1,0 +1,189 @@
+{
+  "version": "2.0",
+  "projectname": "Redmi Note 14 Pro 2026-04-17 14-35-31",
+  "background": {
+    "ratio": "auto",
+    "isZoomFixed": false,
+    "padding": 0.0,
+    "inset": 0.0,
+    "round": 0.0,
+    "shadowOpacity": 0.95,
+    "insetColorString": "#59FFFFFF",
+    "crop": {
+      "rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0
+      },
+      "ratio": "auto"
+    },
+    "content": {
+      "id": 31
+    },
+    "deviceOverlay": {
+      "imageName": "fs_pixel9_obsidian.png",
+      "isEnable": false,
+      "model": {
+        "phone_model": "Pixel 9",
+        "type": "Google",
+        "name": "fs_pixel9_obsidian",
+        "model_width": 1611,
+        "model_height": 3352,
+        "original_width": 1080,
+        "original_height": 2400,
+        "screen_width": 1439,
+        "screen_height": 3198,
+        "screen_roundness": 182,
+        "color": "obsidian",
+        "color_value": "#343434",
+        "download_url": "https://imobie-resource.com/backgroud/model/fs_pixel9_obsidian.png",
+        "md5": "f7dfce31d5236d5a580e247652c32fd2",
+        "description": ""
+      }
+    }
+  },
+  "cursor": {
+    "isEnable": true,
+    "size": 3.0,
+    "styleId": "1001",
+    "effect": {
+      "style": "regular"
+    },
+    "clickSound": {
+      "volume": 1.0,
+      "soundID": 1,
+      "isEnable": false
+    },
+    "isHideWhenIdle": false
+  },
+  "motion": {
+    "mouseAnimationStyle": 2,
+    "mouseMovementSpring": {
+      "stiffness": 470.0,
+      "damping": 70.0,
+      "mass": 3.0
+    },
+    "screenAnimationStyle": 1,
+    "screenMovementSpring": {
+      "stiffness": 170.0,
+      "damping": 50.0,
+      "mass": 3.0
+    },
+    "isMouseMoveSpringEnable": true,
+    "blur": {
+      "cursorMoveBlur": 0.5,
+      "screenZoomBlur": 0.5,
+      "isEnable": true,
+      "screenMoveBlur": 0.5
+    }
+  },
+  "camera": {
+    "aiPortrait": {
+      "isEnable": false,
+      "avatarProgress": 0.5
+    },
+    "isEnable": false,
+    "size": 0.35,
+    "layoutIndex": 0,
+    "round": 0.5,
+    "isScaledWhenZoom": true,
+    "scale": 0.8,
+    "layoutFlip": false,
+    "horizontalMirror": false,
+    "filter": "none",
+    "avatarProgress": 0.5
+  },
+  "audio": {
+    "isMuted": false,
+    "isMutedSystem": false,
+    "isMutedDevice": false,
+    "volumeEnhancer": 1.0,
+    "volumeEnhancerSystem": 1.0,
+    "volumeEnhancerDevice": 1.0,
+    "isDenoise": false,
+    "isBeauty": false
+  },
+  "shortcut": {
+    "isEnable": true,
+    "style": 0,
+    "backgroundOpacity": 0.8,
+    "fontSize": 24.0,
+    "position": 1,
+    "hiddenShortcuts": {},
+    "isSingleKeyEnable": false,
+    "textColorString": "#FFFFFFFF",
+    "backgroundColorString": "#FF000000"
+  },
+  "subtitles": {
+    "isEnable": true,
+    "pageStyle": {
+      "bottomPadding": 5.0,
+      "upPadding": 5.0,
+      "fontSize": 18.0,
+      "aligment": 0
+    }
+  },
+  "waterMark": {
+    "isEnable": true,
+    "size": 0.1,
+    "opacity": 1.0,
+    "position": 2
+  },
+  "playTracks": [
+    {
+      "speed": 1.0,
+      "type": 0,
+      "isDisplayCursor": true,
+      "begin": 0.011526053154200877,
+      "end": 0.17528172934419617,
+      "duration": 300.833333
+    },
+    {
+      "speed": 1.0,
+      "type": 0,
+      "isDisplayCursor": true,
+      "begin": 0.24632160228233926,
+      "end": 0.3041464788000679,
+      "duration": 300.833333
+    },
+    {
+      "speed": 1.0,
+      "type": 0,
+      "isDisplayCursor": true,
+      "begin": 0.3413681009056742,
+      "end": 0.3446255141187007,
+      "duration": 300.833333
+    },
+    {
+      "speed": 1.0,
+      "type": 0,
+      "isDisplayCursor": true,
+      "begin": 0.3565338383825383,
+      "end": 0.3600090302883275,
+      "duration": 300.833333
+    },
+    {
+      "speed": 1.0,
+      "type": 0,
+      "isDisplayCursor": true,
+      "begin": 0.3882275885633359,
+      "end": 0.3994872103380929,
+      "duration": 300.833333
+    },
+    {
+      "speed": 1.0,
+      "type": 0,
+      "isDisplayCursor": true,
+      "begin": 0.41718752111157925,
+      "end": 1.0,
+      "duration": 300.833333
+    }
+  ],
+  "zoomTracks": [],
+  "layoutTracks": [],
+  "trackZoom": 0.3335658597253947,
+  "trackVersion": "2.3.0.0",
+  "operateSystem": "win",
+  "annotationTracks": []
+}

@@ -1,0 +1,64 @@
+{
+  "uniqueID": "ead03c4f-734a-4472-a273-ecef05fc0869",
+  "autoZoomStyle": "D2",
+  "polyrecorderVersion": "2.3.0.0",
+  "platform": "Win",
+  "recorders": [
+    {
+      "configuration": {
+        "displayId": "123123",
+        "captureKeyStrokes": false
+      },
+      "id": "externalDevice",
+      "type": "externalDevice",
+      "sessions": [
+        {
+          "durationMs": 300833.333,
+          "processTimeEndMs": 57762078.0,
+          "processTimeStartMs": 57461015.0,
+          "unixEndMs": 1776433232.0,
+          "unixStartMs": 1776432931.0,
+          "outputFilename": "external_device.mp4",
+          "deviceFrameRate": 0.0,
+          "videoSize": {
+            "height": 1920.0,
+            "width": 864.0
+          },
+          "recordingScale": 1.0,
+          "displayRefreshRate": 0.0,
+          "loseInputDuration": 0,
+          "manufactor": "Android",
+          "changesFilename": "external-device-video-changes.json",
+          "videoOrientation": "portrait"
+        }
+      ],
+      "audioSessions": [
+        {
+          "durationMs": 301023.492,
+          "processTimeEndMs": 57762078.0,
+          "processTimeStartMs": 57461015.0,
+          "unixEndMs": 1776433232.0,
+          "unixStartMs": 1776432931.0,
+          "outputFilename": "external_device.m4a",
+          "deviceFrameRate": 0.0,
+          "recordingScale": 1.0,
+          "displayRefreshRate": 0.0,
+          "loseInputDuration": 0
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "durationMs": 301359.0,
+      "processTimeEndMs": 57762343.0,
+      "processTimeStartMs": 57460984.0,
+      "unixEndMs": 1776433232.0,
+      "unixStartMs": 1776432931.0,
+      "deviceFrameRate": 0.0,
+      "recordingScale": 1.0,
+      "displayRefreshRate": 0.0,
+      "loseInputDuration": 0
+    }
+  ]
+}
